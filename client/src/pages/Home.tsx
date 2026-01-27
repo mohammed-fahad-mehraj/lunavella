@@ -72,11 +72,12 @@ export default function Home() {
             
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <Button 
-                onClick={() => document.getElementById('menu')?.scrollIntoView({ behavior: 'smooth' })}
+                onClick={() => window.open('#', '_blank')}
                 size="lg" 
                 className="w-full sm:w-auto text-lg h-14 px-8 rounded-full bg-primary hover:bg-primary/90 text-white border-none shadow-lg hover:scale-105 transition-all duration-300"
+                data-testid="button-order-online"
               >
-                View Our Menu
+                Order Online
               </Button>
               <Button 
                 onClick={() => document.getElementById('reservation')?.scrollIntoView({ behavior: 'smooth' })}
@@ -156,11 +157,10 @@ export default function Home() {
             >
               <div className="relative z-10 rounded-2xl overflow-hidden shadow-2xl">
                 <img 
-                  src="https://pixabay.com/get/g58034af91faee03888f30419a59f9d73b555d6a68176805eeebd8690a1ce26e90f4208bd63da055a9182e92aa2ae96567ef8ff2ae704861f426c6e36af7878ee_1280.jpg" 
-                  alt="Chef cooking pasta" 
+                  src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?auto=format&fit=crop&w=800&q=80" 
+                  alt="Italian Restaurant Interior" 
                   className="w-full h-auto"
                 />
-                {/* HTML Comment: Chef cooking in kitchen pasta flour */}
               </div>
               {/* Decorative elements */}
               <div className="absolute -bottom-6 -right-6 w-32 h-32 bg-accent rounded-full -z-0 opacity-20 blur-2xl"></div>

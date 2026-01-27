@@ -56,7 +56,7 @@ async function seedDatabase() {
       description: "A Roman classic with Pecorino Romano cheese and freshly cracked black pepper.",
       price: "$20",
       isSignature: false,
-      imageUrl: "https://images.unsplash.com/photo-1627207644006-27f3916d63df?w=800&q=80",
+      imageUrl: "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?w=800&q=80",
     },
     {
       category: "Pasta",
