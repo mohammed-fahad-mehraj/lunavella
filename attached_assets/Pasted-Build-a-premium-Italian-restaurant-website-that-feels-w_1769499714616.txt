@@ -1,0 +1,207 @@
+Build a premium Italian restaurant website that feels warm, elegant, playful, and modern — not dark, not generic.
+The website should be suitable for a high-end Italian restaurant brand and strong enough to be shown in a professional developer portfolio.
+
+🏷️ Brand Identity
+
+Restaurant Name: “Lunavella”
+(A unique, elegant Italian-inspired name that does not reference real brands)
+
+Brand personality:
+
+Warm
+
+Artistic
+
+Authentic Italian
+
+Friendly but premium
+
+🎨 Visual Design Direction
+
+Theme: Light, airy, and playful
+
+Background colors:
+
+Soft cream / off-white
+
+Subtle olive green accents
+
+Muted terracotta highlights
+
+Typography:
+
+Elegant serif font for headings (Italian luxury feel)
+
+Clean sans-serif font for body text
+
+Rounded cards, generous spacing, smooth hover effects
+
+Soft shadows, no harsh borders
+
+🏠 Home Page (Hero Section – VERY IMPORTANT)
+
+Full-screen hero section
+
+Background: light gradient or soft food-themed image overlay
+
+Main headline (large & elegant):
+“Authentic Italian Flavors, Crafted With Love”
+
+Sub-headline:
+“Handmade pasta, fresh ingredients, and timeless recipes straight from Italy.”
+
+Two CTA buttons:
+
+View Menu
+
+Reserve a Table
+
+Smooth scroll behavior when buttons are clicked
+
+🍕 About the Restaurant
+
+Short story section explaining:
+
+Family-inspired Italian cooking
+
+Fresh ingredients
+
+Traditional recipes with a modern twist
+
+Include a soft image placeholder of pasta / chef / kitchen
+
+📜 Menu Section
+
+Display menu items in beautiful cards grouped into categories:
+
+Starters
+
+Bruschetta Classica
+
+Burrata & Olive Oil
+
+Pasta
+
+Tagliatelle al Ragù
+
+Cacio e Pepe
+
+Truffle Mushroom Pasta
+
+Pizza
+
+Margherita
+
+Prosciutto e Funghi
+
+Desserts
+
+Tiramisu
+
+Panna Cotta
+
+Each item should include:
+
+Name
+
+Short description
+
+Price
+
+⭐ Signature Dishes
+
+Highlight 3 dishes with larger cards
+
+Include image placeholders
+
+Hover animation on cards
+
+🕯️ Why Choose Lunavella
+
+Show 3–4 feature cards:
+
+Fresh Handmade Pasta
+
+Authentic Italian Recipes
+
+Cozy Ambience
+
+Friendly Service
+
+🗓️ Reservation Section
+
+Simple reservation form:
+
+Name
+
+Email
+
+Date
+
+Time
+
+Number of Guests
+
+Button: Book Table
+
+Form does not need backend logic (frontend only)
+
+📍 Location & Contact
+
+Address placeholder
+
+Phone number placeholder
+
+Email placeholder
+
+Optional embedded map placeholder
+
+🦶 Footer
+
+Restaurant name
+
+Short tagline
+
+Social media icons (placeholders)
+
+Copyright text
+
+⚙️ Technical Requirements
+
+Use React + Vite
+
+Use Tailwind CSS
+
+Component-based structure
+
+Mobile-first & fully responsive
+
+Clean folder organization
+
+No paid libraries
+
+Ensure project runs with npm run dev without errors
+
+✨ Enhancements (Important)
+
+Smooth scrolling
+
+Subtle entrance animations
+
+SEO-friendly meta tags
+
+Accessible color contrast
+
+High-quality placeholder images
+
+🎯 Final Goal
+
+This website should:
+
+Feel real and premium
+
+Look impressive in a developer portfolio
+
+Clearly demonstrate modern UI design and React skills
+
+Generate complete, clean, production-ready code with no missing files or errors.
